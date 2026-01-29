@@ -1,0 +1,9 @@
+Package: com.fixlag.menu
+Name: FixLagScriptMenu
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: An awesome library of some sort!!
+Maintainer: HuyMythic
+Author: HuyMythic
+Section: System
+Tag: role::developer
